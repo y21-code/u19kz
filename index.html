@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html lang="ru">
+<html lang="en">
 <head>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-HJF4J9NYR1"></script>
@@ -32,7 +32,7 @@
   "url": "https://www.u19kz.com",
   "image": "https://www.u19kz.com/favicon.png",
   "jobTitle": "Founder & Developer",
-  "description": "Программист и основатель стартапов O-GO и World Travel. Футболист с разрядом КМС (Кандидат в мастера спорта).",
+  "description": "Developer and founder of the startups O-GO and World Travel. Footballer with Candidate Master of Sports (KMS) rank.",
   "sameAs": [
     "https://instagram.com/u19kz"
   ],
@@ -55,18 +55,18 @@
     {
       "@type": "Occupation",
       "name": "Founder",
-      "description": "Основатель O-GO — приложения-агрегатора скидок в Казахстане"
+      "description": "Founder of O-GO — a discount aggregator app in Kazakhstan"
     },
     {
       "@type": "Occupation",
       "name": "Founder",
-      "description": "Основатель World Travel — приложения для планирования путешествий"
+      "description": "Founder of World Travel — a travel planning app"
     }
   ],
   "award": [
-    "КМС (Кандидат в мастера спорта) по футболу",
-    "Финалист Google Developer Groups Praxis 2.0",
-    "Финалист Decentrathon 5.0"
+    "Candidate Master of Sports (KMS) in football",
+    "Finalist, Google Developer Groups Praxis 2.0",
+    "Finalist, Decentrathon 5.0"
   ]
 }
 </script>
@@ -612,13 +612,13 @@ footer { flex-direction: column; gap: 24px; padding: 48px 32px; }
     const container = document.getElementById('collabEntries');
     if (!container) return;
     if (!entries || !Object.keys(entries).length) {
-      container.innerHTML = '<div class="collab-empty">Пока нет идей. Будь первым! 💡</div>';
+      container.innerHTML = '<div class="collab-empty">No ideas yet. Be the first! 💡</div>';
       return;
     }
     const arr = Object.values(entries).reverse();
     container.innerHTML = arr.map(e => `
       <div class="collab-entry">
-        <div class="collab-entry-name">${e.name || 'Аноним'}</div>
+        <div class="collab-entry-name">${e.name || 'Anonymous'}</div>
         <div class="collab-entry-idea">${e.idea}</div>
         <div class="collab-entry-date">${e.date}</div>
       </div>
@@ -631,7 +631,7 @@ footer { flex-direction: column; gap: 24px; padding: 48px 32px; }
     const name = document.getElementById('collabName').value.trim();
     const idea = document.getElementById('collabIdea').value.trim();
     if (!idea) return;
-    const date = new Date().toLocaleDateString('ru', {day:'numeric', month:'long', year:'numeric'});
+    const date = new Date().toLocaleDateString('en', {day:'numeric', month:'long', year:'numeric'});
     push(ref(db, 'collab'), { name, idea, date, ts: Date.now() });
     document.getElementById('collabName').value = '';
     document.getElementById('collabIdea').value = '';
@@ -685,7 +685,7 @@ footer { flex-direction: column; gap: 24px; padding: 48px 32px; }
     const grid = document.getElementById('blogGrid');
     if (!grid) return;
     if (!entries || !Object.keys(entries).length) {
-      grid.innerHTML = '<div class="blog-empty">Пока нет постов. Скоро напишу что-нибудь... ✍️</div>';
+      grid.innerHTML = '<div class="blog-empty">No posts yet. I\'ll write something soon... ✍️</div>';
       return;
     }
     const arr = Object.values(entries).reverse();
@@ -693,7 +693,7 @@ footer { flex-direction: column; gap: 24px; padding: 48px 32px; }
       <div class="blog-post">
         <div class="blog-post-header">
           <div class="blog-post-date">${p.date}</div>
-          <div class="blog-post-tag">${p.tag || 'Мысли'}</div>
+          <div class="blog-post-tag">${p.tag || 'Thoughts'}</div>
         </div>
         <div class="blog-post-title">${p.title}</div>
         <div class="blog-post-body">${p.body}</div>
@@ -708,7 +708,7 @@ footer { flex-direction: column; gap: 24px; padding: 48px 32px; }
     const body = document.getElementById('blogBody').value.trim();
     const tag = document.getElementById('blogTag').value.trim();
     if (!title || !body) return;
-    const date = new Date().toLocaleDateString('ru', {day:'numeric', month:'long', year:'numeric'});
+    const date = new Date().toLocaleDateString('en', {day:'numeric', month:'long', year:'numeric'});
     push(ref(db, 'blog'), { title, body, tag, date, ts: Date.now() });
     document.getElementById('blogTitle').value = '';
     document.getElementById('blogBody').value = '';
@@ -738,10 +738,10 @@ footer { flex-direction: column; gap: 24px; padding: 48px 32px; }
     <h1 class="hero-name">Abdulla</h1>
     <div class="hero-line"></div>
     <p class="hero-desc">
-      <span>Футболист. Программист.</span><br>
-      Моя философия проста — <strong>Live yours.<strong><br>
+      <span>Footballer. Developer.</span><br>
+      My philosophy is simple — <strong>Live yours.<strong><br>
 
-Пустые разговоры и лишний пафос - это просто шум. Мне всегда было проще показать дело и доказать всё реальным результатом, а не словами.<br>
+Empty talk and extra bravado are just noise. It has always been easier for me to show the work and prove everything with real results, not words.<br>
     </p>
     <a href="https://instagram.com/u19kz" target="_blank" class="insta-btn">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
@@ -802,31 +802,31 @@ footer { flex-direction: column; gap: 24px; padding: 48px 32px; }
 <!-- ABOUT -->
 
 <section class="section" id="aboutSection">
-  <div class="section-label">О себе</div>
+  <div class="section-label">About</div>
   <div class="about-grid">
     <div class="about-heading reveal">
-      Я не просто<br>
-      <em>играю в футбол</em><br>
-      и пишу код.
+      I don't just<br>
+      <em>play football</em><br>
+      and write code.
     </div>
     <div class="about-text reveal">
-        <p>Меня зовут <strong>Abdulla</strong> Я <strong>Founder / Стартапер</strong> у меня уже два собственных проекта, которые я развиваю прямо сейчас. </p>
-        <p>Сейчас всё свободное время вкладываю в развитие своих проектов.</p>
-        <p>Говорят, дисциплина из спорта помогает лучше писать код, а логика из кода – думать на поле. Ну, звучит неплохо и кажется у меня это работает. Два сапога – пара, как говорится.</p>
+        <p>My name is <strong>Abdulla</strong>. I'm a <strong>Founder / Startup builder</strong> — I already have two projects of my own that I'm developing right now.</p>
+        <p>Right now I'm putting all my free time into growing these projects.</p>
+        <p>They say discipline from sport helps you write better code, and logic from code helps you think better on the field. Well, it sounds decent, and it seems to work for me. Two peas in a pod, as they say.</p>
     </div>
   </div>
   <div class="stats reveal">
     <div class="stat">
       <div class="stat-num">∞</div>
-      <div class="stat-label">Часов тренировок</div>
+      <div class="stat-label">Training hours</div>
     </div>
     <div class="stat">
       <div class="stat-num">02</div>
-      <div class="stat-label">Стартап-проекта</div>
+      <div class="stat-label">Startup projects</div>
     </div>
     <div class="stat">
       <div class="stat-num">5+</div>
-      <div class="stat-label">Книг прочитано</div>
+      <div class="stat-label">Books read</div>
     </div>
   </div>
 </section>
@@ -834,17 +834,17 @@ footer { flex-direction: column; gap: 24px; padding: 48px 32px; }
 <!-- STARTUPS -->
 
 <section class="startups-section">
-  <div class="section-label">Мои стартапы</div>
+  <div class="section-label">My Startups</div>
   <div class="startup-grid">
     <div class="startup-card reveal">
-      <div class="startup-tag">Проект №1 · В разработке</div>
+      <div class="startup-tag">Project #1 · In Development</div>
       <div class="startup-name">O-GO</div>
-      <div class="startup-desc">Мобильное приложение, которое собирает только реальные скидки из онлайн и офлайн магазинов в одном месте. Больше никаких фейковых акций — только честные предложения, которые реально выгодны.</div>
+      <div class="startup-desc">A mobile app that gathers only real discounts from online and offline stores in one place. No more fake promotions — just honest deals that are actually worth it.</div>
     </div>
     <div class="startup-card reveal">
-      <div class="startup-tag">Проект №2 · В разработке</div>
+      <div class="startup-tag">Project #2 · In Development</div>
       <div class="startup-name">World Travel</div>
-      <div class="startup-desc">Приложение, которое помогает планировать и организовывать путешествия. Рекомендации по местам, маршрутам и достопримечательностям, заметки и возможность делиться впечатлениями. С World Travel каждое путешествие станет незабываемым.</div>
+      <div class="startup-desc">An app that helps you plan and organize trips. Recommendations for places, routes, and attractions, notes, and the ability to share your experiences. With World Travel, every trip becomes unforgettable.</div>
     </div>
   </div>
 </section>
@@ -852,42 +852,42 @@ footer { flex-direction: column; gap: 24px; padding: 48px 32px; }
 <!-- BOOKS -->
 
 <section class="section books-section">
-  <div class="section-label">Что читаю</div>
+  <div class="section-label">What I'm Reading</div>
   <div class="books-grid">
     <div class="book-card reveal">
       <div class="book-num">01</div>
-      <div class="book-title">Действуй разумно! Как научиться думать и принимать решения</div>
-      <div class="book-author">Брайан Трейси</div>
+      <div class="book-title">Act Wisely! How to Learn to Think and Make Decisions</div>
+      <div class="book-author">Brian Tracy</div>
     </div>
     <div class="book-card reveal">
       <div class="book-num">02</div>
-      <div class="book-title">Иди туда, где страшно. Именно там ты обретешь силу</div>
-      <div class="book-author">Джим Лоулесс</div>
+      <div class="book-title">Taming Tigers: Go Where It's Scary — That's Where You'll Find Your Strength</div>
+      <div class="book-author">Jim Lawless</div>
     </div>
     <div class="book-card reveal">
       <div class="book-num">03</div>
-      <div class="book-title">Тихая сила. Как достичь успеха, если не любишь быть в центре внимания</div>
-      <div class="book-author">Сьюзан Кейн</div>
+      <div class="book-title">Quiet: The Power of Introverts in a World That Can't Stop Talking</div>
+      <div class="book-author">Susan Cain</div>
     </div>
     <div class="book-card reveal">
       <div class="book-num">04</div>
-      <div class="book-title">Выйди из зоны комфорта. 21 метод повышения личной эффективности</div>
-      <div class="book-author">Брайан Трейси</div>
+      <div class="book-title">Get Out of Your Comfort Zone: 21 Ways to Improve Personal Effectiveness</div>
+      <div class="book-author">Brian Tracy</div>
     </div>
     <div class="book-card reveal">
       <div class="book-num">05</div>
-      <div class="book-title">Богатый папа, бедный папа</div>
-      <div class="book-author">Роберт Кийосаки</div>
+      <div class="book-title">Rich Dad Poor Dad</div>
+      <div class="book-author">Robert Kiyosaki</div>
     </div>
     <div class="book-card reveal">
       <div class="book-num">06</div>
-      <div class="book-title">Нет оправданий! Сила самодисциплины</div>
-      <div class="book-author">Брайан Трейси</div>
+      <div class="book-title">No Excuses! The Power of Self-Discipline</div>
+      <div class="book-author">Brian Tracy</div>
     </div>
     <div class="book-card reveal">
       <div class="book-num">07</div>
-      <div class="book-title">Психология денег. Вечные уроки богатства, жадности и счастья</div>
-      <div class="book-author">Морган Хаузел</div>
+      <div class="book-title">The Psychology of Money: Timeless Lessons on Wealth, Greed, and Happiness</div>
+      <div class="book-author">Morgan Housel</div>
     </div>
   </div>
 </section>
@@ -896,74 +896,74 @@ footer { flex-direction: column; gap: 24px; padding: 48px 32px; }
 
 <section class="countdown-section">
   <div class="countdown-inner reveal">
-    <div class="countdown-tag">🚀 Запуск проекта</div>
+    <div class="countdown-tag">🚀 Project Launch</div>
     <div class="countdown-title">O-GO App</div>
-    <div class="countdown-subtitle">До официального запуска осталось</div>
+    <div class="countdown-subtitle">Time until official launch</div>
     <div class="countdown-blocks">
       <div class="countdown-block">
         <span class="cd-num" id="cdDays">000</span>
-        <span class="cd-label">Дней</span>
+        <span class="cd-label">Days</span>
       </div>
       <div class="cd-sep">:</div>
       <div class="countdown-block">
         <span class="cd-num" id="cdHours">00</span>
-        <span class="cd-label">Часов</span>
+        <span class="cd-label">Hours</span>
       </div>
       <div class="cd-sep">:</div>
       <div class="countdown-block">
         <span class="cd-num" id="cdMins">00</span>
-        <span class="cd-label">Минут</span>
+        <span class="cd-label">Minutes</span>
       </div>
       <div class="cd-sep">:</div>
       <div class="countdown-block">
         <span class="cd-num" id="cdSecs">00</span>
-        <span class="cd-label">Секунд</span>
+        <span class="cd-label">Seconds</span>
       </div>
     </div>
-    <div class="countdown-done" id="cdDone">O-GO запущен! 🚀</div>
-    <div class="countdown-date">Дата запуска — <span>1 августа 2026</span></div>
+    <div class="countdown-done" id="cdDone">O-GO is live! 🚀</div>
+    <div class="countdown-date">Launch date — <span>August 1, 2026</span></div>
   </div>
 </section>
 
 <!-- ACHIEVEMENTS -->
 
 <section class="achievements-section">
-  <div class="section-label">Достижения</div>
+  <div class="section-label">Achievements</div>
   <div class="achievements-grid">
     <div class="achievement-card reveal">
       <div class="achievement-icon">⚽</div>
-      <div class="achievement-event">Футбол</div>
-      <div class="achievement-title">КМС (Кандидат в мастера спорта)</div>
-      <div class="achievement-desc">Присвоено спортивное звание КМС по футболу за высокий уровень игры и результаты на соревнованиях.</div>
-      <div class="achievement-badge">🎖 Звание КМС</div>
+      <div class="achievement-event">Football</div>
+      <div class="achievement-title">KMS (Candidate Master of Sports)</div>
+      <div class="achievement-desc">Awarded the KMS sports rank in football for a high level of play and competition results.</div>
+      <div class="achievement-badge">🎖 KMS Rank</div>
     </div>
     <div class="achievement-card reveal">
       <div class="achievement-icon">🥇</div>
       <div class="achievement-event">AI Vibe Coding Hackathon</div>
-      <div class="achievement-title">Топ проект хакатона</div>
-      <div class="achievement-desc">Стартап-проект вошёл в топ лучших работ на соревновании по AI и разработке.</div>
-      <div class="achievement-badge">🎖 Сертификат</div>
+      <div class="achievement-title">Top Hackathon Project</div>
+      <div class="achievement-desc">The startup project ranked among the best entries in an AI and development competition.</div>
+      <div class="achievement-badge">🎖 Certificate</div>
     </div>
     <div class="achievement-card reveal">
       <div class="achievement-icon">🚀</div>
       <div class="achievement-event">Google Developer Groups — Praxis 2.0</div>
-      <div class="achievement-title">Финалист</div>
-      <div class="achievement-desc">Прошёл до финала со своим стартап-проектом на официальном мероприятии Google Developer Groups.</div>
-      <div class="achievement-badge">🎖 Сертификат</div>
+      <div class="achievement-title">Finalist</div>
+      <div class="achievement-desc">Reached the finals with a startup project at an official Google Developer Groups event.</div>
+      <div class="achievement-badge">🎖 Certificate</div>
     </div>
     <div class="achievement-card reveal">
       <div class="achievement-icon">⚡</div>
       <div class="achievement-event">Hackathon: Mangystau Hub</div>
-      <div class="achievement-title">Участник</div>
-      <div class="achievement-desc">Принял участие в региональном хакатоне Mangystau Hub, представив свои разработки.</div>
-      <div class="achievement-badge">🎖 Сертификат</div>
+      <div class="achievement-title">Participant</div>
+      <div class="achievement-desc">Took part in the regional Mangystau Hub hackathon, presenting his projects.</div>
+      <div class="achievement-badge">🎖 Certificate</div>
     </div>
     <div class="achievement-card reveal">
       <div class="achievement-icon">🔗</div>
       <div class="achievement-event">Decentrathon 5.0</div>
-      <div class="achievement-title">Финалист · В процессе</div>
-      <div class="achievement-desc">Прошёл до финала на блокчейн-хакатоне Decentrathon 5.0. Сертификат в процессе получения.</div>
-      <div class="achievement-badge">⏳ Сертификат скоро</div>
+      <div class="achievement-title">Finalist · In Progress</div>
+      <div class="achievement-desc">Reached the finals at the Decentrathon 5.0 blockchain hackathon. Certificate pending.</div>
+      <div class="achievement-badge">⏳ Certificate Coming Soon</div>
     </div>
   </div>
 </section>
@@ -971,32 +971,32 @@ footer { flex-direction: column; gap: 24px; padding: 48px 32px; }
 <!-- PROJECTS -->
 
 <section class="startups-section" id="projectsSection" style="background:var(--dark);">
-  <div class="section-label">Мои проекты</div>
+  <div class="section-label">My Projects</div>
   <p class="about-text reveal" style="max-width:640px;margin-bottom:48px;color:var(--text-muted);font-size:12px;line-height:2.2;">
-    Вот некоторые проекты, которые я уже построил. Если хочешь увидеть любой из них в действии — <strong style="color:var(--cream);">просто дай знать</strong>. Их много, буду постепенно добавлять — <strong style="color:var(--gold-light);">будь в курсе.</strong>
+    Here are some projects I've already built. If you'd like to see any of them in action — <strong style="color:var(--cream);">just let me know</strong>. There are more of them, and I'll keep adding — <strong style="color:var(--gold-light);">stay tuned.</strong>
   </p>
   <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1px;background:rgba(201,168,76,0.1);border:1px solid rgba(201,168,76,0.1);">
 
 <div class="startup-card reveal">
-  <div class="startup-tag">Проект №1 · Онлайн</div>
+  <div class="startup-tag">Project #1 · Live</div>
   <div class="startup-name">Forum</div>
-  <div class="startup-desc" style="margin-bottom:28px;">Полноценный форум с хостингом. Уже запущен и работает прямо сейчас.</div>
+  <div class="startup-desc" style="margin-bottom:28px;">A full-featured hosted forum. Already launched and running right now.</div>
   <a href="https://forum-m3vd.onrender.com" target="_blank" style="display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--cream);font-size:10px;letter-spacing:0.3em;text-transform:uppercase;border:1px solid rgba(201,168,76,0.3);padding:12px 20px;transition:all 0.3s;position:relative;overflow:hidden;" onmouseover="this.style.color='#0A0A08';this.style.background='#C9A84C'" onmouseout="this.style.color='var(--cream)';this.style.background='transparent'">
     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-    Открыть сайт
+    Open Site
   </a>
 </div>
 
 <div class="startup-card reveal">
-  <div class="startup-tag">Проект №2 · Скоро</div>
+  <div class="startup-tag">Project #2 · Coming Soon</div>
   <div class="startup-name">Social Network</div>
-  <div class="startup-desc">Собственная социальная сеть. Хочешь увидеть — дай знать, запущу специально для тебя.</div>
+  <div class="startup-desc">A social network of my own. Want to see it — let me know, I'll launch it specially for you.</div>
 </div>
 
 <div class="startup-card reveal">
-  <div class="startup-tag">Проект №3 · Скоро</div>
+  <div class="startup-tag">Project #3 · Coming Soon</div>
   <div class="startup-name">Mini Framework</div>
-  <div class="startup-desc">Собственный мини-фреймворк. Хочешь увидеть — дай знать, покажу как это работает.</div>
+  <div class="startup-desc">A mini-framework of my own. Want to see it — let me know, I'll show you how it works.</div>
 </div>
 
   </div>
@@ -1007,31 +1007,26 @@ footer { flex-direction: column; gap: 24px; padding: 48px 32px; }
 <nav class="float-nav" id="floatNav">
   <a class="float-nav-item" href="#heroSection">Home</a>
   <div class="float-nav-dot"></div>
-  <a class="float-nav-item" href="#aboutSection">О себе</a>
+  <a class="float-nav-item" href="#aboutSection">About</a>
   <div class="float-nav-dot"></div>
-  <a class="float-nav-item" href="#projectsSection">Проекты</a>
-  <div class="lang-switcher">
-    <button class="lang-btn active" onclick="window._setLang('ru')">RU</button>
-    <button class="lang-btn" onclick="window._setLang('en')">EN</button>
-    <button class="lang-btn" onclick="window._setLang('kz')">KZ</button>
-  </div>
+  <a class="float-nav-item" href="#projectsSection">Projects</a>
 </nav>
 
 <!-- COLLAB WALL -->
 
 <section class="collab-section">
-  <div class="section-label">🤝 Коллаборация</div>
+  <div class="section-label">🤝 Collaborate</div>
   <div class="collab-layout">
     <div>
-      <p style="font-size:12px;line-height:2;color:var(--text-muted);margin-bottom:32px;">Есть идея для совместного проекта? <strong style="color:var(--cream);">Напиши — я читаю каждое сообщение.</strong> Лучшие идеи получат ответ лично.</p>
+      <p style="font-size:12px;line-height:2;color:var(--text-muted);margin-bottom:32px;">Got an idea for a joint project? <strong style="color:var(--cream);">Write to me — I read every message.</strong> The best ideas get a personal reply.</p>
       <div class="collab-form">
-        <input class="gb-input" id="collabName" placeholder="Имя / Instagram / LinkedIn" maxlength="50">
-        <input class="gb-input" id="collabIdea" placeholder="Твоя идея для коллаборации..." maxlength="200">
-        <button class="gb-submit" id="collabSubmit">Отправить идею</button>
+        <input class="gb-input" id="collabName" placeholder="Name / Instagram / LinkedIn" maxlength="50">
+        <input class="gb-input" id="collabIdea" placeholder="Your collaboration idea..." maxlength="200">
+        <button class="gb-submit" id="collabSubmit">Send Idea</button>
       </div>
     </div>
     <div class="collab-entries" id="collabEntries">
-      <div class="collab-empty">Пока нет идей. Будь первым! 💡</div>
+      <div class="collab-empty">No ideas yet. Be the first! 💡</div>
     </div>
   </div>
 </section>
@@ -1039,23 +1034,23 @@ footer { flex-direction: column; gap: 24px; padding: 48px 32px; }
 <!-- AI CHAT -->
 
 <section class="ai-section">
-  <div class="section-label">🤖 Спроси Abdulla AI</div>
+  <div class="section-label">🤖 Ask Abdulla AI</div>
   <p class="about-text reveal" style="max-width:600px;margin:0 auto 0;font-size:12px;line-height:2;color:var(--text-muted);text-align:center;">
-    Не можешь спросить меня лично? <strong style="color:var(--cream);">AI знает обо мне всё</strong> — проекты, цели, увлечения. Задай любой вопрос.
+    Can't ask me in person? <strong style="color:var(--cream);">The AI knows everything about me</strong> — projects, goals, interests. Ask it anything.
   </p>
   <div class="ai-chat-wrap reveal">
     <div class="ai-chat-header">
       <div class="ai-avatar">A</div>
       <div class="ai-header-info">
         <div class="ai-name">Abdulla AI</div>
-        <div class="ai-status">● Онлайн</div>
+        <div class="ai-status">● Online</div>
       </div>
     </div>
     <div class="ai-messages" id="aiMessages">
-      <div class="ai-msg bot"><div class="ai-msg-bubble">Привет! Я цифровой двойник Abdulla 👋 Знаю о нём всё — проекты, футбол, книги, цели. Спрашивай!</div></div>
+      <div class="ai-msg bot"><div class="ai-msg-bubble">Hey! I'm Abdulla's digital twin 👋 I know everything about him — projects, football, books, goals. Ask away!</div></div>
     </div>
     <div class="ai-input-wrap">
-      <input class="ai-input" id="aiInput" placeholder="Напиши вопрос об Abdulla..." maxlength="200">
+      <input class="ai-input" id="aiInput" placeholder="Ask a question about Abdulla..." maxlength="200">
       <button class="ai-send" id="aiSend">➤</button>
     </div>
   </div>
@@ -1117,38 +1112,6 @@ footer { flex-direction: column; gap: 24px; padding: 48px 32px; }
     });
   })();
 
-  // ═══ LANGUAGE SWITCHER ═══
-  (function() {
-    const translations = {
-      ru: {
-        'hero-tag': 'Portfolio · 2026',
-        'hero-desc-main': 'Футболист. Программист. Стартапер.',
-        'hero-desc-sub': 'Человек, который не стоит на месте',
-        'about-label': 'О себе',
-        'about-h': 'Я не просто играю в футбол и пишу код.',
-      },
-      en: {
-        'hero-tag': 'Portfolio · 2026',
-        'hero-desc-main': 'Footballer. Developer. Founder.',
-        'hero-desc-sub': 'A person who never stands still',
-        'about-label': 'About',
-        'about-h': "I don't just play football and write code.",
-      },
-      kz: {
-        'hero-tag': 'Портфолио · 2026',
-        'hero-desc-main': 'Футболшы. Бағдарламашы. Стартапер.',
-        'hero-desc-sub': 'Орнында тұрмайтын адам',
-        'about-label': 'Мен туралы',
-        'about-h': 'Мен тек футбол ойнап, код жазбаймын.',
-      }
-    };
-    window._setLang = function(lang) {
-      document.querySelectorAll('.lang-btn').forEach(b => b.classList.toggle('active', b.textContent.toLowerCase() === lang));
-      const t = translations[lang];
-      const tag = document.querySelector('.hero-tag'); if (tag) tag.textContent = t['hero-tag'];
-    };
-  })();
-
   // ═══ COLLAB WALL ═══
   (function() {
     const KEY = 'abdulla_collab';
@@ -1156,10 +1119,10 @@ footer { flex-direction: column; gap: 24px; padding: 48px 32px; }
 
     function render() {
       const container = document.getElementById('collabEntries');
-      if (!entries.length) { container.innerHTML = '<div class="collab-empty">Пока нет идей. Будь первым! 💡</div>'; return; }
+      if (!entries.length) { container.innerHTML = '<div class="collab-empty">No ideas yet. Be the first! 💡</div>'; return; }
       container.innerHTML = [...entries].reverse().map(e => `
         <div class="collab-entry">
-          <div class="collab-entry-name">${e.name || 'Аноним'}</div>
+          <div class="collab-entry-name">${e.name || 'Anonymous'}</div>
           <div class="collab-entry-idea">${e.idea}</div>
           <div class="collab-entry-date">${e.date}</div>
         </div>
@@ -1186,19 +1149,19 @@ footer { flex-direction: column; gap: 24px; padding: 48px 32px; }
     const input = document.getElementById('aiInput');
     const sendBtn = document.getElementById('aiSend');
 
-    const SYSTEM = `Ты — цифровой двойник Abdulla. Отвечай от первого лица, коротко и по делу (2-4 предложения).
-Вот всё о тебе:
-- Имя: Abdulla, Instagram: @u19kz, сайт: u19kz.com
-- КМС по футболу, занимаешься программированием и стартапами
-- Стартапы: O-GO (агрегатор скидок, запуск 1 августа 2026), World Travel (планировщик путешествий)
-- Языки: JavaScript 70%, Go 70%, React 65%, Python 60%, SQL 60%, Node.js 55%
-- Проекты: Forum (forum-m3vd.onrender.com), Social Network, Mini Framework
-- Хакатоны: AI Vibe Coding (топ проект), Google Dev Groups Praxis 2.0 (финал), Mangystau Hub, Decentrathon 5.0 (финал)
-- Книги: Брайан Трейси, Джим Лоулесс, Сьюзан Кейн, Кийосаки, Джон Кехо
-- Музыка: Central Cee (любимый), Tems, RnBoi, Massari, The Neighbourhood
-- Путешествовал: Узбекистан, Казахстан, Азербайджан. Мечтает: США, Европа
-- Философия: "Live yours"
-- Язык ответа: на том языке на котором спрашивают`;
+    const SYSTEM = `You are Abdulla's digital twin. Reply in the first person, briefly and to the point (2-4 sentences).
+Here is everything about you:
+- Name: Abdulla, Instagram: @u19kz, website: u19kz.com
+- KMS (Candidate Master of Sports) in football, works in programming and startups
+- Startups: O-GO (discount aggregator, launching August 1, 2026), World Travel (trip planner)
+- Languages: JavaScript 70%, Go 70%, React 65%, Python 60%, SQL 60%, Node.js 55%
+- Projects: Forum (forum-m3vd.onrender.com), Social Network, Mini Framework
+- Hackathons: AI Vibe Coding (top project), Google Dev Groups Praxis 2.0 (finalist), Mangystau Hub, Decentrathon 5.0 (finalist)
+- Books: Brian Tracy, Jim Lawless, Susan Cain, Kiyosaki, John Kehoe
+- Music: Central Cee (favorite), Tems, RnBoi, Massari, The Neighbourhood
+- Traveled: Uzbekistan, Kazakhstan, Azerbaijan. Dreams of: USA, Europe
+- Philosophy: "Live yours"
+- Response language: always reply in English`;
 
     let history = [];
 
@@ -1244,14 +1207,14 @@ footer { flex-direction: column; gap: 24px; padding: 48px 32px; }
           })
         });
         const data = await res.json();
-        const reply = data.reply || data.content?.[0]?.text || 'Хм, не могу ответить сейчас...';
+        const reply = data.reply || data.content?.[0]?.text || "Hmm, can't reply right now...";
         removeTyping();
         addMsg(reply, 'bot');
         history.push({ role: 'assistant', content: reply });
         if (history.length > 10) history = history.slice(-10);
       } catch(e) {
         removeTyping();
-        addMsg('Что-то пошло не так, попробуй ещё раз 🙏', 'bot');
+        addMsg('Something went wrong, please try again 🙏', 'bot');
       }
       sendBtn.disabled = false;
       input.focus();
@@ -1630,7 +1593,7 @@ footer { flex-direction: column; gap: 24px; padding: 48px 32px; }
       document.getElementById('cdDays').textContent = pad(d, 3);
       document.getElementById('cdHours').textContent = pad(h);
       document.getElementById('cdMins').textContent = pad(m);
-      // Секунды с анимацией
+      // Seconds with animation
       const secEl = document.getElementById('cdSecs');
       secEl.textContent = pad(s);
       secEl.style.transform = 'scale(1.06)';
